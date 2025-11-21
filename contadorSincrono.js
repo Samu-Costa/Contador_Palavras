@@ -23,5 +23,5 @@ function contador_Palavras_Sincrono(texto){
 }
 
 
-const texto = lerArquivo('arquivo.txt');
+const texto = lerArquivo('texto.txt');
 contador_Palavras_Sincrono(texto);

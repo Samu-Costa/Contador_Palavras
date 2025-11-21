@@ -22,5 +22,5 @@ async function contador_Palavras_Assincrono (texto){
 }
 
 
-const texto = lerArquivoAssincrono('arquivo.txt');
+const texto = lerArquivoAssincrono('texto.txt');
 contador_Palavras_Assincrono(texto);
